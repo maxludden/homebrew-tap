@@ -7,7 +7,12 @@ class RichGradientCli < Formula
   sha256 "3ecb1ab942da7fe70be74509d3ef88565c3410a177238de298615151435fe295"
   license "MIT"
 
-  depends_on "python@3.13"
+  # typer >= 0.29 requires pydantic; use Homebrew's bottled pydantic (and its
+  # pydantic-core) instead of building pydantic-core and maturin with Rust.
+  depends_on "pydantic" => :no_linkage
+  depends_on "python@3.14"
+
+  pypi_packages exclude_packages: ["pydantic"]
 
   resource "amplitude-analytics" do
     url "https://files.pythonhosted.org/packages/cb/86/08c31c588dc6601bdac591e3a709cf964ca9a5f32fcb8d2eb0be93fdfcf5/amplitude_analytics-1.3.0.tar.gz"
