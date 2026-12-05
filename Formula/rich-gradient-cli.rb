@@ -3,8 +3,8 @@ class RichGradientCli < Formula
 
   desc "Render files, URLs, stdin, and text with rich-gradient from the command-line"
   homepage "https://github.com/maxludden/rich-gradient-cli"
-  url "https://files.pythonhosted.org/packages/0d/dc/a677b2ef1c614ee80233e78b202ab16f6b8dbb2e6ebec8d23b4ac8505ab2/rich_gradient_cli-0.4.6.tar.gz"
-  sha256 "3ecb1ab942da7fe70be74509d3ef88565c3410a177238de298615151435fe295"
+  url "https://files.pythonhosted.org/packages/1f/03/2c826404a83fc9f99cb2284906b742ee5685501b2a085ac43152b79814c2/rich_gradient_cli-0.4.9.tar.gz"
+  sha256 "5344ddd91e4afafe6b2c67a25817b045bb258ee0847233dc8ad8caa87ee860bc"
   license "MIT"
 
   # typer >= 0.29 requires pydantic; use Homebrew's bottled pydantic (and its
@@ -70,8 +70,8 @@ class RichGradientCli < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/ad/8f/21021859316f44289101638dc74d82e13d722d8533e4b8708a3ab7c8461a/typer-0.28.0.tar.gz"
-    sha256 "69ab84ef79fd601cff071bbd2566d855ecadfd93adbc4b3360b9924359bdd857"
+    url "https://files.pythonhosted.org/packages/f4/8f/4583099c74623e04610d9df01ff58a9217935e88fdbd4b14167ebe99c134/typer-0.29.3.tar.gz"
+    sha256 "8189a53bb9684dc551e0b61e71904b323214884f2eb14bfe71aa859ae980d10a"
   end
 
   def install
